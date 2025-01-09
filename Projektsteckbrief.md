@@ -10,7 +10,7 @@ Go Nuts! Der Nuss Shop
 * Von jung bis alt.
 
 ## Teammitglieder und Verantwortungsbereich
-* Cornelia Strauch -> Authentifizierung, Customer management, Favoritenliste
+* Cornelia Strauch -> Authentifizierung, Profilverwaltung, Favoritenliste
 * Kevin Bollich -> Administrative Verwaltung, Startseite, Suchfunktion
 * Jonathan Ritzdorf -> Warenkorb, Bestellung, Shipping
 
