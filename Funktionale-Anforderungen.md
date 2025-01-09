@@ -24,7 +24,7 @@ Nach einer Suchanfrage wird dem Nutzer eine Trefferliste mit den passenden Produ
 
 ## FN004: Nutzerkonto und Profilverwaltung  
 **Kurzbeschreibung:**  
-Der Nutzer kann sich registrieren, einloggen und sein Profil verwalten. Dies beinhaltet die Verwaltung von Kontodaten, Adressdaten und Zahlungsmethoden.  
+Der Nutzer kann sich registrieren, einloggen und sein Profil verwalten. Dies beinhaltet die Verwaltung von Kontodaten und Adressdaten.  
 **Priorität:** Hoch  
 **Akteure/Rollen:** Kunde  
 
@@ -46,9 +46,9 @@ Der Nutzer kann Produkte in einen Warenkorb legen, diesen einsehen und bearbeite
 
 ---
 
-## FN007: Kaufhistorie und Rechnungsansicht  
+## FN007: Bestellhistorie  
 **Kurzbeschreibung:**  
-Der Nutzer kann vergangene Käufe und Rechnungen einsehen.  
+Der Nutzer kann vergangene Bestellungen einsehen.  
 **Priorität:** niedrig  
 **Akteure/Rollen:** Kunde  
 
